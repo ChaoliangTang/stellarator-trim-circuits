@@ -1,0 +1,24 @@
+{
+  "design_paper": "10.1017/S0022377823000880",
+  "design_commit": "c9135d4de3dba54640b1d693057fd048054a424f",
+  "design_licence": "GPL-3.0",
+  "experimental_dataset": "10.34770/sdmb-h590",
+  "comparisons": [
+    {
+      "design_url": "https://github.com/tmqian/Muse-Design-Paper/blob/c9135d4de3dba54640b1d693057fd048054a424f/FAMUS-files/tf-coils.focus",
+      "design_git_blob_sha1": "e48bd3b8671b4ff63356e09fe7fc487bb6d20804",
+      "dataset_member": "Data_Paper/Package/MUSE_CODE/src/MUSE_EF/GuidingCenter/data/muse_tf_coils.focus",
+      "dataset_git_blob_sha1": "e48bd3b8671b4ff63356e09fe7fc487bb6d20804",
+      "sha256": "4c7c103d88b71c6e25ab1c85e189758fb369bfcbae04b09b7d2cdc4f14902059",
+      "byte_identical": true
+    },
+    {
+      "design_url": "https://github.com/tmqian/Muse-Design-Paper/blob/c9135d4de3dba54640b1d693057fd048054a424f/FAMUS-files/muse-magnets.focus",
+      "design_git_blob_sha1": "5f6e78b947507d5fdb368b800e70904c1a23fd77",
+      "dataset_member": "Data_Paper/Package/MUSE_CODE/src/MUSE_EF/GuidingCenter/data/zot80.focus",
+      "dataset_git_blob_sha1": "5f6e78b947507d5fdb368b800e70904c1a23fd77",
+      "sha256": "4b95a5ba50f4977f56c129b2a000ddc5ffbf29192813e04fe49b7e118c3d4d40",
+      "byte_identical": true
+    }
+  ]
+}

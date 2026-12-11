@@ -1,0 +1,10 @@
+{
+  "inner_fit_rms_m": 4.53432647037814e-08,
+  "refined_fit_rms_m": 8.81986611137411e-08,
+  "refined_nominal_normal_rms_uT": 0.00819557361121742,
+  "step_doubling_max_endpoint_mm": 0.00220696436924871,
+  "step_doubling_rms_endpoint_mm": 0.0009377487439913279,
+  "min_trim_main_sampled_m": 0.17471039632629393,
+  "min_trim_trim_sampled_m": 0.0674054228513648,
+  "min_trim_surface_sampled_m": 0.13490117471224755
+}

@@ -1,0 +1,6 @@
+# Preserve source-data and audit-manifest bytes across operating systems.
+* -text
+*.md text eol=lf
+*.png binary
+*.npy binary
+*.npz binary

@@ -1,0 +1,103 @@
+{
+  "id": "doi-10-34770-sdmb-h590",
+  "title": "Dataset for paper Error Field Measurements and Correction on MUSE Permanent Magnet Stellarator",
+  "files": [
+    {
+      "source": "pdc_describe",
+      "full_path": "",
+      "name": "",
+      "extension": null,
+      "size": 0,
+      "display_size": "0 Bytes",
+      "download_url": "https://g-ef94ef.f0ad1.36fe.data.globus.org/10.34770/sdmb-h590/563"
+    },
+    {
+      "source": "pdc_describe",
+      "full_path": "Data_Paper.zip",
+      "name": "Data_Paper.zip",
+      "extension": "zip",
+      "size": 7932035386,
+      "display_size": "7.93 GB",
+      "download_url": "https://g-ef94ef.f0ad1.36fe.data.globus.org/10.34770/sdmb-h590/563/Data_Paper.zip"
+    },
+    {
+      "source": "pdc_describe",
+      "full_path": "README.txt",
+      "name": "README.txt",
+      "extension": "txt",
+      "size": 2500,
+      "display_size": "2.5 KB",
+      "download_url": "https://g-ef94ef.f0ad1.36fe.data.globus.org/10.34770/sdmb-h590/563/README.txt"
+    }
+  ],
+  "description": "This dataset contains the data and scripts required to generate all the figures in the paper \"Error Field Measurements and Correction on MUSE Permanent Magnet Stellarator\u201d. The data includes electron mapping images and related metadata.",
+  "abstract": null,
+  "rights": [
+    {
+      "identifier": "CC BY",
+      "uri": "https://creativecommons.org/licenses/by/4.0/",
+      "name": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "authors": [
+    {
+      "value": "Chu, Xu",
+      "name_type": "Personal",
+      "given_name": "Xu",
+      "family_name": "Chu",
+      "identifier": {
+        "value": "0000-0002-0382-6428",
+        "scheme": "ORCID",
+        "scheme_uri": "https://orcid.org"
+      },
+      "affiliation": {
+        "value": "Princeton University",
+        "identifier": "https://ror.org/00hx57361",
+        "scheme": "ROR",
+        "scheme_uri": null
+      },
+      "sequence": 0
+    },
+    {
+      "value": "Zarnstorff, Michael",
+      "name_type": "Personal",
+      "given_name": "Michael",
+      "family_name": "Zarnstorff",
+      "identifier": {
+        "value": "0000-0001-7525-0539",
+        "scheme": "ORCID",
+        "scheme_uri": "https://orcid.org"
+      },
+      "affiliation": {
+        "value": "Princeton Plasma Physics Laboratory",
+        "identifier": "https://ror.org/03vn1ts68",
+        "scheme": "ROR",
+        "scheme_uri": null
+      },
+      "sequence": 1
+    },
+    {
+      "value": "Hammond, Ken",
+      "name_type": "Personal",
+      "given_name": "Ken",
+      "family_name": "Hammond",
+      "identifier": {
+        "value": "0000-0002-1104-4434",
+        "scheme": "ORCID",
+        "scheme_uri": "https://orcid.org"
+      },
+      "affiliation": {
+        "value": "Princeton Plasma Physics Laboratory",
+        "identifier": "https://ror.org/03vn1ts68",
+        "scheme": "ROR",
+        "scheme_uri": null
+      },
+      "sequence": 2
+    }
+  ],
+  "doi_value": "10.34770/sdmb-h590",
+  "doi_url": "https://doi.org/10.34770/sdmb-h590",
+  "total_file_size": 7932037886,
+  "embargo_date": null,
+  "globus_url": "https://app.globus.org/file-manager?origin_id=bb151d8e-ea3f-4612-b357-94d07f538f0c&origin_path=%2F10.34770%2Fsdmb-h590%2F"
+}

@@ -1,0 +1,8 @@
+{
+  "case_current_direction": 2,
+  "undisplaced_main_coils": true,
+  "point_count": 140,
+  "maximum_relative_rotated_B": 4.513276488024431e-15,
+  "same_section_endpoint_difference_mm": 0.10228217574519356,
+  "rotated_section_endpoint_difference_mm": 1.2343989509669507e-11
+}

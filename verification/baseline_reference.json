@@ -1,0 +1,376 @@
+{
+  "project": "P1",
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "commands": [
+    {
+      "command": "experiment.py",
+      "seconds": 55.313
+    },
+    {
+      "command": "correlation.py",
+      "seconds": 6.062
+    },
+    {
+      "command": "validation.py",
+      "seconds": 64.907
+    },
+    {
+      "command": "resonance.py",
+      "seconds": 66.75
+    },
+    {
+      "command": "target_return.py",
+      "seconds": 176.343
+    },
+    {
+      "command": "fixed_points.py",
+      "seconds": 200.25
+    },
+    {
+      "command": "manifold.py",
+      "seconds": 322.11
+    },
+    {
+      "command": "harmonic_control.py",
+      "seconds": 129.047
+    },
+    {
+      "command": "harmonic_orbits.py --workers 4",
+      "seconds": 1114.734
+    },
+    {
+      "command": "check_harmonics.py",
+      "seconds": 61.734
+    },
+    {
+      "command": "figures.py",
+      "seconds": 65.329
+    }
+  ],
+  "tables": [
+    {
+      "file": "correction.csv",
+      "rows": 672,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "correlated_shifts.csv",
+      "rows": 5,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "fieldlines.csv",
+      "rows": 2048,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "harmonic_control.csv",
+      "rows": 36,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "harmonic_grid.csv",
+      "rows": 12,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "harmonic_periodic_points.csv",
+      "rows": 24,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "joint_objective.csv",
+      "rows": 72,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "manifold_crossings.csv",
+      "rows": 4,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "manifold_paths.csv",
+      "rows": 244,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "periodic_point_trials.csv",
+      "rows": 10,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "periodic_points.csv",
+      "rows": 12,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "random_layouts.csv",
+      "rows": 512,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "refined_fields.csv",
+      "rows": 96,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    },
+    {
+      "file": "twelve_return.csv",
+      "rows": 48,
+      "identical": true,
+      "max_abs": 0.0,
+      "max_relative": 0.0,
+      "string_mismatches": 0
+    }
+  ],
+  "figures": [
+    {
+      "file": "circuit_performance.png",
+      "identical_pixels": true
+    },
+    {
+      "file": "fieldline_response.png",
+      "identical_pixels": true
+    },
+    {
+      "file": "geometry_floor.png",
+      "identical_pixels": true
+    },
+    {
+      "file": "harmonic_tradeoff.png",
+      "identical_pixels": true
+    },
+    {
+      "file": "periodic_topology.png",
+      "identical_pixels": true
+    }
+  ],
+  "arrays": [
+    {
+      "file": "correction_currents.npz",
+      "key": "physical_currents_At",
+      "shape": [
+        672,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "X",
+      "shape": [
+        96,
+        48,
+        3
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "N",
+      "shape": [
+        96,
+        48,
+        3
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "area",
+      "shape": [
+        96,
+        48
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "trim_xyz",
+      "shape": [
+        128,
+        48,
+        3
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "trim_dl",
+      "shape": [
+        128,
+        48,
+        3
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "A",
+      "shape": [
+        4608,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "E",
+      "shape": [
+        4608,
+        48
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "y",
+      "shape": [
+        32,
+        4608
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "shifts",
+      "shape": [
+        32,
+        16,
+        3
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "fields.npz",
+      "key": "currents",
+      "shape": [
+        3,
+        32,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "harmonic_controls.npz",
+      "key": "physical_currents_At",
+      "shape": [
+        36,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "harmonic_controls.npz",
+      "key": "design_H",
+      "shape": [
+        4,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "harmonic_controls.npz",
+      "key": "design_rhs",
+      "shape": [
+        12,
+        4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "harmonic_controls.npz",
+      "key": "validation_H",
+      "shape": [
+        4,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "harmonic_controls.npz",
+      "key": "validation_rhs",
+      "shape": [
+        12,
+        4
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "joint_currents.npz",
+      "key": "physical_currents_At",
+      "shape": [
+        72,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    },
+    {
+      "file": "return_jacobian_m_per_At.npy",
+      "key": "return_jacobian_m_per_At",
+      "shape": [
+        2,
+        128
+      ],
+      "bitwise": true,
+      "max_abs": 0.0
+    }
+  ]
+}

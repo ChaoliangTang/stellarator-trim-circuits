@@ -1,0 +1,2 @@
+case,layout,steps,direction,saddle_R_m,saddle_Z_m,forward_saddle_shift_m,center_R_m,center_Z_m,center_forward_closure_m,closure_m,multiplier,scalar_map_difference_m
+0,untrimmed,192,1,1.2823398697059993,0.09593828954654128,0.0,1.2907571789417525,0.026945146404526228,1.1360713447540244e-14,1.7764110486817194e-15,1.0028478029703363,4.638176972373309e-15

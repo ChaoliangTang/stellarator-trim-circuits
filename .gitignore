@@ -1,0 +1,31 @@
+# Python environments, caches, build products, and editor settings
+__pycache__/
+*.py[cod]
+*.nb[ci]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local downloads, raw exposures and a derived plot built from an exposure
+/P1/device_validation/muse/members/
+/P1/device_validation/muse/muse_optical_test.png
+*.zip
+*.tar
+*.tar.gz
+*.pdf
+
+# Clean-room runs are generated separately from the archived numerical results
+/verification/clean_replay/
+*.log
+.env
+.env.*
+!.env.example

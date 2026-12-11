@@ -1,0 +1,3 @@
+# Optional cross-check of W7-X annotations against a locally supplied source PDF.
+-r requirements.txt
+PyMuPDF>=1.25,<2

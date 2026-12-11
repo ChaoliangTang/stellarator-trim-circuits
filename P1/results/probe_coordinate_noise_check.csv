@@ -1,0 +1,9 @@
+case,state_A,state_B,sigma_coord_mm,repetitions,reject_fraction,centered_noise_false_positive
+2,plus,minus,0.025,2000,1.0,0.05
+2,plus,minus,0.05,2000,1.0,0.0485
+2,plus,minus,0.1,2000,1.0,0.056
+2,plus,minus,0.25,2000,0.6055,0.058
+2,0,1,0.025,2000,1.0,0.0455
+2,0,1,0.05,2000,1.0,0.0555
+2,0,1,0.1,2000,1.0,0.0495
+2,0,1,0.25,2000,0.5875,0.0455

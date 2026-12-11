@@ -1,0 +1,64 @@
+{
+  "n_phases": 5,
+  "n_lobes_per_phase": 2,
+  "rmse_cm_harmonic_lobes": [
+    1.917999618326505,
+    4.704614456097936
+  ],
+  "rmse_cm_no_phase_lobes": [
+    4.620718558839091,
+    3.9818468077011704
+  ],
+  "pooled_rmse_cm_harmonic": 3.5925005021869025,
+  "pooled_rmse_cm_no_phase": 4.313127867337115,
+  "measurement_minus_prediction_one_artwork_pixel_max_delta_cm": 0.1035541752799933,
+  "correct_pairwise_order_per_lobe": [
+    8,
+    8
+  ],
+  "permutations_equal_or_better": 10,
+  "paired_phase_permutations": 120,
+  "amplitude_100A_held_out_cm": [
+    15.111111,
+    11.814815
+  ],
+  "amplitude_100A_sqrtI_prediction_cm": [
+    15.79409964571367,
+    12.371538235690508
+  ],
+  "amplitude_100A_linearI_prediction_cm": [
+    15.111111,
+    11.901234666666667
+  ],
+  "first_harmonic_reported_interval_test": {
+    "A": {
+      "minimum_extra_cm": 0.0,
+      "example_coefficients": [
+        13.11812256718395,
+        -3.4701225671839495,
+        3.6025243715133906
+      ]
+    },
+    "B": {
+      "minimum_extra_cm": 0.5009596269398034,
+      "example_coefficients": [
+        11.236045755491897,
+        -4.223086128552094,
+        1.5645757896665429
+      ]
+    }
+  },
+  "B_certificate_degrees": [
+    -144,
+    -72,
+    0,
+    72
+  ],
+  "B_certificate_weights": [
+    -0.19098300562505255,
+    0.30901699437494745,
+    -0.30901699437494745,
+    0.19098300562505255
+  ],
+  "B_certificate_lower_bound_cm": 0.500959626939804
+}
